@@ -28,5 +28,5 @@ en una red privada interna.
 
 Clonar el repositorio:
 ```bash
-git clone https://github.com/USUARIO/practica-proxy-cache.git
-cd practica-proxy-cache
+git clone https://github.com/leandrormd00/Proxy-cache.git
+cd Proxy-cache
